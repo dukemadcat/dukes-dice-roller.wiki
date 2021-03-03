@@ -4,6 +4,11 @@
 
 After installation a new button will appear on the left sidebar. It will open the dice roller.
 
+# Roll Type
+![Rolltype](https://i.imgur.com/JSAIGQx.png)
+
+In order to change who can see your roll you need to change it in your chat window.
+
 # Dice Roller
 
 ![Window](https://i.imgur.com/BZUJuPi.png)
