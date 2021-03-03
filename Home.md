@@ -6,7 +6,7 @@ After installation a new button will appear on the left sidebar. It will open th
 
 # Dice Roller
 
-![Window](https://i.imgur.com/DvXeK1f.png)
+![Window](https://i.imgur.com/BZUJuPi.png)
 
 ## Basic rolls
 
@@ -16,7 +16,7 @@ The basic rolls will simple roll one of the named dice. The rolls will be affect
 
 The advanced rolls give possibilities to create more complex dice rolls.
 
-![Advanced](https://i.imgur.com/HNmO62M.png)
+![Advanced](https://i.imgur.com/cPxGAh9.png)
 
 1. Dice count
 2. Dice type
