@@ -59,3 +59,6 @@ Mode specifies if the roll will be made as
 Please be aware that Mode only works if your roll mode in chat is set to public roll.
 
 ![Public Roll](https://i.imgur.com/qiVPgM3.png)
+
+# Roll
+Will roll your dice in chat.
