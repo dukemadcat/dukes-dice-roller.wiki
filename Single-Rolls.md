@@ -1,5 +1,11 @@
 ![Single Rolls](https://i.imgur.com/2S1WH5W.png)
 
+Every roll made as a single roll will be executed in 3 possible ways:
+1. If you are a GM or player and did select any token you are allowed to control the roll will be executed this token and the attributs of this token will be used for advanced dice rolls as attribute modifiers.
+2. If you are a player and did not select any token your character will execute your rolls and also attribute values will be taken from your character´s sheet.
+3. If you are a GM and did not select any token but you tried to use an attribute as modifier an error message will remind you to select a token first.
+
+
 # Basic Rolls
 
 The basic rolls will simple roll one of the named dice. The rolls will be affected by the [Advantage](#Advantage) setting.
@@ -12,8 +18,8 @@ The advanced rolls give possibilities to create more complex dice rolls.
 
 1. Dice count
 2. Dice type
-3. Ability modificator
-4. Other modificator
+3. Ability modifier
+4. Other modifier
 
 # Optional settings
 
