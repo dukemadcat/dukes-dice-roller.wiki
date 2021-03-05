@@ -9,7 +9,7 @@ After installation a new button will appear on the left sidebar.
 
 The dice roller will provide to tabs for different dice roll tasks:
 
-![Roll Selection](https://i.imgur.com/bKTmvMm.png)
+![Roll Selection](https://i.imgur.com/v7vea8r.png)
 
 * [[Single Rolls]]
 * [[Mass Rolls]]
