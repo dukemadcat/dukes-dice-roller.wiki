@@ -2,7 +2,10 @@
 
 ![Sidebar](https://i.imgur.com/dy6wdWd.png)
 
-After installation a new button will appear on the left sidebar. It will open the dice roller.
+After installation a new button will appear on the left sidebar. 
+
+* Clicking with the left mouse button will open the dice roller.
+* Clicking with the right mouse button will open a [[quick dice roll menu|Quick Rolls]].
 
 The dice roller will provide to tabs for different dice roll tasks:
 
