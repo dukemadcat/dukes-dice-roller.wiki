@@ -1,4 +1,4 @@
-![Mass Rolls](https://i.imgur.com/tfOiHBg.png)
+![Mass Rolls](https://i.imgur.com/wkP5Rf3.png)
 
 Mass rolls will only be executed either as GM or as your standard character.
 
