@@ -7,11 +7,13 @@ After installation a new button will appear on the left sidebar.
 * Clicking with the left mouse button will open the dice roller.
 * Clicking with the right mouse button will open a [[quick dice roll menu|Quick Rolls]].
 
+## Dice Roller
+
 The dice roller will provide to tabs for different dice roll tasks:
 
 ![Roll Selection](https://i.imgur.com/v7vea8r.png)
 
-* [[Single Rolls]]
+* [[Advanced Rolls]]
 * [[Mass Rolls]]
 
 Both tasks provide the optons:
